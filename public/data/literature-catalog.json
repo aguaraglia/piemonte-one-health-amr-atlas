@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "edition": "pie_amr_atlas",
-  "selection_note": "Selezione curata e aggiornata il 2026-11-19: studi regionali o locali con collegamento territoriale esplicito al Piemonte (titolo/abstract, o testo integrale open access per i casi dubbi). L'afferenza degli autori da sola non basta. Esclusi per ora gli studi di sola resistenza antifungina e ai biocidi (decisione di ambito aperta). Non equivale a una revisione sistematica e gli studi locali non sono trasformati in stime regionali.",
+  "selection_note": "Selezione curata il 2026-11-19 e integrata il 2026-12-11 con PMID 43106727: studi regionali o locali con collegamento territoriale esplicito al Piemonte (titolo/abstract, o testo integrale open access per i casi dubbi). Per PMID 43106727 il Piemonte non compare nel testo e si pubblica solo il conteggio di isolati: i tassi di resistenza del paper sono nazionali (Italia vs Spagna), la provenienza regionale deriva dai metadati NCBI BioSample (geo_loc_name) citati nella Data Availability, e 14 isolati italiani non hanno regione dichiarata. L'afferenza degli autori da sola non basta. Esclusi per ora gli studi di sola resistenza antifungina e ai biocidi (decisione di ambito aperta). Non equivale a una revisione sistematica e gli studi locali non sono trasformati in stime regionali.",
   "records": [
     {
       "id": "pubmed_41137582",
@@ -62,6 +62,18 @@
       "pmid": "42643404",
       "doi": "10.3389/fvets.2026.1861912",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/42643404/"
+    },
+    {
+      "id": "pubmed_43106727",
+      "year": 2026,
+      "title": "Genomic Characterization of Streptococcus suis Serotype 9 Sequence Type 123 Reveals Emerging Beta-Lactam Reduced Susceptibility in Italy and Spain.",
+      "authors": "Massacci FR et al.",
+      "journal": "Transbound Emerg Dis",
+      "scope": "veterinary_amr",
+      "geographic_link": "Piemonte (6 isolati di S. suis sierotipo 9 da suini con streptococcosi, raccolti nel 2017, 2019, 2020 e 2021, di cui 3 ST123). Scala: regione. Conteggio di isolati, non un tasso di resistenza regionale. I tassi di resistenza del paper sono nazionali (Italia vs Spagna). La provenienza regionale deriva dai metadati NCBI BioSample (geo_loc_name) citati nella Data Availability. 14 isolati italiani non hanno regione dichiarata (nei BioSample: Italy: unknown). Il paper dichiara 85 isolati italiani e 81 spagnoli; nei 164 BioSample citati gli isolati italiani con accession sono 83.",
+      "pmid": "43106727",
+      "doi": "10.1155/tbed/1408627",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43106727/"
     },
     {
       "id": "pubmed_39779737",
