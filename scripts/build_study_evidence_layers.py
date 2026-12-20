@@ -48,6 +48,7 @@ ORGANISM = {
     "pubmed_42075683": "Staphylococcus spp. condivisi tra cani e proprietari",
     "pubmed_42197353": "geni di resistenza nel microbiota delle api",
     "pubmed_42643404": "Actinobacillus pleuropneumoniae (suini)",
+    "pubmed_43106727": "Streptococcus suis sierotipo 9 (6 isolati da suini, di cui 3 ST123)",
     "pubmed_39779737": "colonizzazione da Enterobacterales ESBL (trapianto)",
     "pubmed_39860416": "batteri multiresistenti in terapia intensiva COVID-19",
     "pubmed_40113017": "uso di antimicrobici e ICA (PPS-3 regionale)",
@@ -194,9 +195,10 @@ def main():
     add("wildlife", P("36621272", "40804996"), prov["Torino"], "Città metropolitana di Torino", "provincia",
         "Centri di recupero della fauna selvatica non localizzati: poligono ISTAT della Città metropolitana.")
     add("regional", P("25759352", "33570474", "35709971", "36140036", "36678437", "38543478", "38725026", "38820893", "39200039",
-                      "40113017", "40239439", "40635096", "42643404", "41137582", "36551431", "35061145", "34203490"),
+                      "40113017", "40239439", "40635096", "42643404", "41137582", "36551431", "35061145", "34203490",
+                      "43106727"),
         region, "Piemonte", "regione",
-        "Gli autori dichiarano il Piemonte, ospedali, RSA o allevamenti non nominati, o isolati raccolti in regione senza scala più fine. Il contorno regionale non è un punto di misura.")
+        "Gli autori dichiarano il Piemonte, ospedali, RSA o allevamenti non nominati, o isolati raccolti in regione senza scala più fine. Il contorno regionale non è un punto di misura. Per PMID 43106727 il testo non dichiara la regione e i tassi di resistenza sono nazionali (Italia vs Spagna): si pubblica solo il conteggio di 6 isolati da suini (raccolti nel 2017, 2019, 2020 e 2021, di cui 3 ST123) ricavato dai metadati NCBI BioSample (geo_loc_name) citati nella Data Availability; 14 isolati italiani non hanno regione dichiarata.")
 
     if set(placed) != set(by_id):
         raise SystemExit(f"Copertura incompleta. Mancanti: {sorted(set(by_id)-set(placed))}. Extra: {sorted(set(placed)-set(by_id))}")

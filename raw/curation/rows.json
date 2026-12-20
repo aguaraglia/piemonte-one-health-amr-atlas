@@ -2398,5 +2398,21 @@
   "fulltext_check": "",
   "pmid_verified": "si",
   "doi_verified": "si (Crossref 1.00)"
+ },
+ {
+  "pmid": "43106727",
+  "doi": "10.1155/tbed/1408627",
+  "year": "2026",
+  "first_author": "Massacci",
+  "title": "Genomic Characterization of Streptococcus suis Serotype 9 Sequence Type 123 Reveals Emerging Beta-Lactam Reduced Susceptibility in Italy and Spain.",
+  "sector": "veterinaria_amr",
+  "scale": "regione",
+  "place": "Piemonte (6 isolati di S. suis sierotipo 9 da suini con streptococcosi, raccolti nel 2017, 2019, 2020 e 2021, di cui 3 ST123)",
+  "decision": "include",
+  "reason": "CC BY 4.0 (Crossref e testo PMC). Il paper non nomina il Piemonte e i tassi di resistenza sono solo Italia vs Spagna: non publicarli come prevalenza regionale. Conteggio dai 164 BioSample citati in Data Availability: geo_loc_name Italy: Piedmont per 6 isolati SS9 da Sus scrofa domesticus, anni 2017 (2), 2019 (1), 2020 (1) e 2021 (2); ST123 = 3. 14 record sono Italy: unknown. In elenco ci sono 83 isolati italiani, contro 85 dichiarati dal paper, e 81 spagnoli. Nessuna MIC nel catalogo pubblico. Elenco in raw/curation/pmid43106727_piemonte_biosample.tsv.",
+  "fulltext_check": "",
+  "pmid_verified": "si",
+  "doi_verified": "si (Crossref, licenza CC BY 4.0)",
+  "geographic_note": "Conteggio di isolati, non un tasso di resistenza regionale. I tassi di resistenza del paper sono nazionali (Italia vs Spagna). La provenienza regionale deriva dai metadati NCBI BioSample (geo_loc_name) citati nella Data Availability. 14 isolati italiani non hanno regione dichiarata (nei BioSample: Italy: unknown). Il paper dichiara 85 isolati italiani e 81 spagnoli; nei 164 BioSample citati gli isolati italiani con accession sono 83."
  }
 ]
