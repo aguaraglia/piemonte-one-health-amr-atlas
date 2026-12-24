@@ -5,9 +5,10 @@ base delle edizioni Lombardia, Veneto e Liguria.
 
 ## Stato
 
-Letteratura scientifica del 19 novembre 2026, integrata l'11 dicembre 2026:
-65 studi con collegamento territoriale al Piemonte, in sei layer (AMR umana,
-veterinaria, alimentare, ambientale, fauna selvatica, studi a scala regionale).
+Letteratura scientifica del 19 novembre 2026, integrata l'11 dicembre 2026 e
+il 20 dicembre 2026: 66 studi con collegamento territoriale al Piemonte, in
+sei layer (AMR umana, veterinaria, alimentare, ambientale, fauna selvatica,
+studi a scala regionale).
 
 - AMR umana: 13 elementi, 37 studi (sette strutture nominate, comuni di Torino
   e Cuneo, Città metropolitana di Torino, province di Vercelli, Novara e
@@ -17,8 +18,9 @@ veterinaria, alimentare, ambientale, fauna selvatica, studi a scala regionale).
 - AMR alimentare: nessun elemento;
 - AMR ambientale: nessun elemento (lo studio sui depuratori 36527555 resta
   dubbio e non è incluso);
-- AMR nella fauna selvatica: 1 elemento, 2 studi (centri di recupero non
-  localizzati, Città metropolitana di Torino);
+- AMR nella fauna selvatica: 1 elemento, 3 studi (centri di recupero sulla
+  Città metropolitana di Torino; PMID 43122198: fauna selvatica, ricci
+  ricoverati al centro di recupero di Torino);
 - studi a scala regionale: 1 elemento, 18 studi.
 
 PMID 43106727 (Massacci FR et al., 2026, CC BY 4.0) entra solo come conteggio
@@ -27,6 +29,11 @@ e 2021, di cui 3 ST123. I tassi di resistenza del paper sono nazionali (Italia
 vs Spagna). La provenienza regionale deriva dai metadati NCBI BioSample
 (`geo_loc_name`) citati nella Data Availability. 14 isolati italiani non hanno
 regione dichiarata. Il contorno regionale non è una prevalenza.
+
+PMID 43122198 (Bellato et al., 2026, Frontiers in Veterinary Science, CC BY)
+entra nel layer della fauna selvatica: tamponi cutanei da 116 ricci europei
+ricoverati al centro di recupero di Torino (maggio 2023 – luglio 2024).
+S. aureus in 32/116 (27,6%); mecC-MRSA in 23/32 isolati (71,9%); mecA assente.
 
 I layer vuoti e le aree senza segnaposto sono nessuna evidenza pubblicata,
 non resistenza zero. Ogni popup cita lo studio e il DOI (o il record PubMed
@@ -42,7 +49,7 @@ contributors, ODbL. Regione Piemonte, SeREMI e il PDF OsMed sono esclusi:
 vedi `metadata/EXCLUDED_SOURCES.md`.
 
 Il conteggio in homepage e in pubblicazioni legge
-`public/data/literature-catalog.json` (65).
+`public/data/literature-catalog.json` (66).
 
 ## Pagine
 

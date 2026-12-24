@@ -49,6 +49,7 @@ ORGANISM = {
     "pubmed_42197353": "geni di resistenza nel microbiota delle api",
     "pubmed_42643404": "Actinobacillus pleuropneumoniae (suini)",
     "pubmed_43106727": "Streptococcus suis sierotipo 9 (6 isolati da suini, di cui 3 ST123)",
+    "pubmed_43122198": "Staphylococcus aureus mecC-MRSA (ricci)",
     "pubmed_39779737": "colonizzazione da Enterobacterales ESBL (trapianto)",
     "pubmed_39860416": "batteri multiresistenti in terapia intensiva COVID-19",
     "pubmed_40113017": "uso di antimicrobici e ICA (PPS-3 regionale)",
@@ -192,8 +193,8 @@ def main():
         "Clinica veterinaria privata, scuderie o quota torinese dell'ospedale veterinario universitario, non localizzate: poligono ISTAT della Città metropolitana.")
     add("veterinary", P("42197353", "34198805"), prov["Cuneo"], "Provincia di Cuneo", "provincia",
         "Apiari e allevamenti suini non localizzati: poligono ISTAT della provincia.")
-    add("wildlife", P("36621272", "40804996"), prov["Torino"], "Città metropolitana di Torino", "provincia",
-        "Centri di recupero della fauna selvatica non localizzati: poligono ISTAT della Città metropolitana.")
+    add("wildlife", P("36621272", "40804996", "43122198"), prov["Torino"], "Città metropolitana di Torino", "provincia",
+        "Centri di recupero della fauna selvatica: poligono ISTAT della Città metropolitana, non un punto. Per PMID 43122198 il setting è fauna selvatica, ricci ricoverati al centro di recupero di Torino.")
     add("regional", P("25759352", "33570474", "35709971", "36140036", "36678437", "38543478", "38725026", "38820893", "39200039",
                       "40113017", "40239439", "40635096", "42643404", "41137582", "36551431", "35061145", "34203490",
                       "43106727"),
